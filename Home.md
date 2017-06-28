@@ -1,1 +1,1 @@
-Welcome to the ATLAS wiki!
+Welcome to the wiki!
